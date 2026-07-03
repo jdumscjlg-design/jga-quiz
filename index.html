@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Das ultimative JGA-Hochzeitsquiz!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <h1>💍 Das große JGA Hochzeits-Quiz 🥂</h1>
+        
+        <div id="quiz-box">
+            <h2 id="question-text">Hier steht die Frage</h2>
+            
+            <div id="answer-buttons" class="btn-grid">
+                </div>
+            
+            <div id="explanation-container" class="hide">
+                <h3>Erklärung:</h3>
+                <p id="explanation-text">Hier steht die Erklärung...</p>
+                <button id="next-btn" class="next-btn">Nächste Frage ➡️</button>
+            </div>
+        </div>
+
+        <div id="result-box" class="hide">
+            <h2>Quiz beendet! 🎉</h2>
+            <p id="score-text"></p>
+            <button onclick="location.reload()" class="next-btn">Nochmal spielen 🔄</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
